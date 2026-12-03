@@ -1,0 +1,21 @@
+/*
+  Специально для тёмной темы при наличии класса,
+  здесь окажутся стили, которые нужно переопределить принудительно,
+  переключая тему
+*/
+
+:root.theme-dark {
+  --bg-color: #000028;
+  --cover-image: url(../images/cover-image-dark.png);
+  --accent-color: #ff0070;
+  --interface-color: #ff0070;
+  --interface-hover-color: rgb(255 0 112 / 0.4);
+  --text-color: #f1b2ce;
+  --decor-text-color: #000028;
+  --title-color: #db00ff;
+  --footer-shadow-color: #ff0070;
+}
+
+.theme-dark .header__rec {
+  display: flex;
+}
